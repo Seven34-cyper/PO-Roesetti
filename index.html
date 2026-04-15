@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+  <html lang="pt-br">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Cosmic Odyssey | Multi-Mechanic Engine</title>
+      <link rel="stylesheet" href="style.css">
+      <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+      <div id="game-container">
+          <canvas id="gameCanvas"></canvas>
+          <div id="ui-layer" class="ui-overlay hidden">
+              <div class="stat-box">TIME: <span id="time-val">01:30</span></div>
+              <div class="stat-box">SCORE: <span id="score-val">0</span></div>
+              <div class="stat-box">WAVE: <span id="wave-val">1/5</span></div>
+          </div>
+          <div id="start-screen" class="screen">
+              <h1>COSMIC ODYSSEY</h1>
+              <p style="margin-bottom: 2rem; color: #94a3b8;">Explore as 7 dimensoes da jogabilidade</p>
+            <div class="mechanics-grid">
+                <div class="mechanic-item"><div class="mechanic-icon">1</div><div class="mechanic-info"><strong>Movimento</strong><br>WASD / Setas</div></div>
+                <div class="mechanic-item"><div class="mechanic-icon">2</div><div class="mechanic-info"><strong>Tiro Basico</strong><br>Espaco para atirar</div></div>
+                <div class="mechanic-item"><div class="mechanic-icon">3</div><div class="mechanic-info"><strong>Esquiva</strong><br>Desvie dos asteroides</div></div>
+                <div class="mechanic-item"><div class="mechanic-icon">4</div><div class="mechanic-info"><strong>Coleta</strong><br>Pegue nucleos de energia</div></div>
+                  <div class="mechanic-item"><div class="mechanic-icon">5</div><div class="mechanic-info"><strong>Quebra de Blocos</strong><br>Destrua barreiras espaciais</div></div>
+                <div class="mechanic-item"><div class="mechanic-icon">6</div><div class="mechanic-info"><strong>Corrida Contra o Tempo</strong><br>Venca antes do cronometro</div></div>
+                <div class="mechanic-item"><div class="mechanic-icon">7</div><div class="mechanic-info"><strong>Sobrevivencia</strong><br>Sobreviva a 5 ondas</div></div>
+              </div>
+              <button class="btn-start" onclick="startGame()">INICIAR MISSAO</button>
+          </div>
+          <div id="game-over-screen" class="screen hidden game-over-screen">
+              <h1 id="end-title">MISSAO FALHOU</h1>
+              <p id="end-stats" style="margin-bottom: 2rem;"></p>
+              <button class="btn-start" onclick="location.reload()">REPLAY</button>
+          </div>
+    </div>
+      <script src="game.js"></script>
+  </body>
+  </html>
